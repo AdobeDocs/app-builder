@@ -2,6 +2,22 @@
 
 Stay up to date with the latest features, improvements, and bug fixes in App Builder and Adobe I/O Runtime.
 
+## December 2026
+
+*December 8, 2026*
+
+### @adobe/aio-cli-plugin-app 15.0.0
+
+#### New Features
+
+- Added `aio app scan` to scan apps for malware on demand, verify scan results, and download a PDF report when available
+- Enabled malware scanning by default for `aio app pack`. If critical vulnerabilities are detected, the command stops without creating `app.zip`. Scan failures or timeouts also stop packaging
+- Added `--no-scan` to skip scanning when packaging an app
+
+Scanning requires Adobe CLI authentication (`aio login`) and an internet connection.
+
+See the [Distribution guide](../guides/app_builder_guides/distribution.md#running-the-pack-command) for packaging and on-demand scanning details.
+
 ## June 2026
 
 *June 1, 2026*
