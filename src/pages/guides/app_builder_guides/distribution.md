@@ -311,7 +311,7 @@ The `aio app pack` command verifies and bundles applications for upload. In the 
 aio app pack
 ```
 
-As part of App Builder's malware scanning initiative, `aio app pack` now scans your app for malware by default before packaging. If the scan detects critical vulnerabilities in the package, the command stops without creating `app.zip`. Scan failures or timeouts also stop packaging. Scanning requires Adobe CLI authentication (`aio login`) and an internet connection. If you still want to package the app despite critical vulnerabilities, use `aio app pack --no-scan` to skip scanning.
+`aio app pack` now scans your app for malware by default before packaging. If the scan detects critical vulnerabilities in the package, the command stops without creating `app.zip`. Scan failures or timeouts also stop packaging. Scanning requires Adobe CLI authentication (`aio login`) and an internet connection. If you still want to package the app despite critical vulnerabilities, use `aio app pack --no-scan` to skip scanning.
 
 When it completes, you will find the app package in your app folder as `dist/app.zip`. Continue to the [Adobe Developer Distribution](https://developer.adobe.com/developer-distribution/) documentation for details on how to upload it.
 
